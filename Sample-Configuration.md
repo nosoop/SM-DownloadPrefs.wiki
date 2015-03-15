@@ -1,5 +1,3 @@
-Sample Configuration
---------------------
 **tl;dr** Redirect a virtual directory structure containing a SteamID3 (account ID) and a file path to a PHP script.
 
 For this example, we'll assume the following:

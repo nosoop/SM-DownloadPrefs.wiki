@@ -1,4 +1,4 @@
-**tl;dr** Redirect a virtual directory structure containing a SteamID3 (account ID) and a file path to a PHP script.
+**tl;dr** Redirect a virtual directory structure containing a SteamID3 (account ID) and a file path to a PHP script, which then sends back a 307 Redirect or a 403 Forbidden to allow / prevent a client from downloading a file.
 
 For this example, we'll assume the following:
   * `sm_dprefs_downloadurl` is set to `http://server.fastdl/dprefs/tf/$STEAMID`.

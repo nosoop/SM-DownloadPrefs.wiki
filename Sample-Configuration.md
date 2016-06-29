@@ -29,3 +29,14 @@ $prefsFilter = new SQLiteDownloadFilter($dbFile);
 ### If using lighttpd:
   * Add this to `lighttpd.conf`: `url.rewrite-once += ( "^/dprefs/tf/(\d+)/(.*)" => "/dprefs.php?steamid=$1&file=$2" )`
   * Force reload the server configuration.
+
+### If using nginx:
+  * Add something along the lines of the following.
+  * `nginx` has a lot more variation in how PHP can be handled, so I'll only cover the rewrite aspect of it here.
+```
+location /dprefs/tf {
+    rewrite ^/dprefs/tf/(\d+)/(.*)$ /dprefs.php?steamid=$1&file=$2;
+    
+    # User-dependent PHP handling here...
+}
+```
